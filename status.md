@@ -1,7 +1,7 @@
 # Windows 白嫖机
 
 - RDP 地址: 
-kkofp-20-64-217-193.run.pinggy-free.link:43345
+yllug-20-64-217-193.run.pinggy-free.link:44409
 - 通道: 
 pinggy（每 50 分钟换新地址）
 - 用户名: 
@@ -20,5 +20,5 @@ ui=True | langpack=True | ime=True | note=中文语言包已装上，桌面外�
 - RDP 服务: 
 Running
 - 时间: 
-2026-12-05 19:47:41
+2026-12-05 20:38:01
  UTC
